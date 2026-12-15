@@ -1,7 +1,5 @@
 # Write your solution here
 
-# Write your solution here
-
 while True:
 
     word = input("Editor: ").lower()
