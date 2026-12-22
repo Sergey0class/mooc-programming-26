@@ -30,6 +30,7 @@ venv/
 env/
 .tmc
 .tmcproject.yml
+.Identifier
 
 # Служебные файлы курса MOOC / TMC
 course_config.toml
