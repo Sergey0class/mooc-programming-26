@@ -19,4 +19,26 @@ course_config.toml
 
 # Системные файлы Windows
 Thumbs.db
+desktop.ini# Python: кэш и скомпилированный байт-код
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Виртуальные окружения (на будущее)
+.venv/
+venv/
+env/
+.tmc
+.tmcproject.yml
+
+# Служебные файлы курса MOOC / TMC
+course_config.toml
+.tmc_test_results.json
+
+# Автогенерируемые файлы VS Code и рабочего пространства TMC
+*.code-workspace
+.vscode/
+
+# Системные файлы Windows
+Thumbs.db
 desktop.ini
