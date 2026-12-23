@@ -89,7 +89,7 @@ def grade_for_the_course(exercise_points: int, exam_points: int) -> int:
 
 
 # Баллы за экзамен — это целые числа от 0 до 20.
-def exam_points(points: int) -> int:
+def exam_points(points: int):
     return points
 
 

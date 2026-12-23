@@ -12,6 +12,7 @@ def palindromes(text1: str):
 
 
 while True:
+
     word = input("Please type in a palindrome: ")
 
     if palindromes(word):

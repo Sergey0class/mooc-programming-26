@@ -22,4 +22,4 @@ def spruce(size):
     print(result)
        
 if __name__ == "__main__":
-    spruce(20)
+    spruce(5)
